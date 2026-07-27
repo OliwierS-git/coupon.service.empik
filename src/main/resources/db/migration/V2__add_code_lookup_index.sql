@@ -1,0 +1,1 @@
+CREATE INDEX idx_coupon_code_upper ON coupons.coupon (UPPER(code));
